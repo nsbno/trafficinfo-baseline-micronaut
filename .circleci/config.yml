@@ -9,7 +9,7 @@ parameters:
     default: "trafficinfo-baseline-micronaut"
 
 orbs:
-  aws-ecr: circleci/aws-ecr@8.2.1
+  aws-ecr: circleci/aws-ecr@10.0.0
   deployment: vydev/deployment@0.3.7
   gradle: circleci/gradle@3.0.0
   terraform: circleci/terraform@3.2.1
