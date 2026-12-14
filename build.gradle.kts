@@ -10,7 +10,7 @@ plugins {
     id("com.google.devtools.ksp")
 
     id("io.micronaut.application") version "5.0.2"
-    id("io.micronaut.test-resources") version "5.0.2"
+    id("io.micronaut.test-resources") version "5.1.0"
 
     id("jacoco")
     id("org.sonarqube") version "7.6.0.18749"
