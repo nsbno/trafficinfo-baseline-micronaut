@@ -128,7 +128,7 @@ dependencies {
     /*
      * Tracing
      */
-    implementation("co.elastic.apm:apm-agent-api:1.57.1")
+    implementation("co.elastic.apm:apm-agent-api:1.57.2")
     implementation("co.elastic.apm:apm-opentracing:1.57.1")
 
     /*
