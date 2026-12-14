@@ -9,7 +9,7 @@ plugins {
     kotlin("plugin.allopen")
     id("com.google.devtools.ksp")
 
-    id("io.micronaut.application") version "5.0.2"
+    id("io.micronaut.application") version "5.1.0"
     id("io.micronaut.test-resources") version "5.0.2"
 
     id("jacoco")
